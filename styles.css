@@ -595,6 +595,23 @@ html[data-theme="light"] .icon-sun { opacity: 1; transform: rotate(0deg); }
   cursor: not-allowed;
 }
 
+.pill-btn-live {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  border: 0;
+  color: #062118;
+  background: linear-gradient(110deg, var(--cyan), var(--violet));
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.pill-btn-live:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 6px 18px rgba(16, 185, 129, 0.26);
+}
+
 .icon-circle {
   width: 36px;
   height: 36px;
